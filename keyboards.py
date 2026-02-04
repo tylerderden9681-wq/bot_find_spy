@@ -10,6 +10,7 @@ choose_theme_locals = InlineKeyboardMarkup(inline_keyboard=[
     [InlineKeyboardButton(text="1. Город и инфраструктура", callback_data="city")],
     [InlineKeyboardButton(text="2. Работа и профессии", callback_data="work")],
     [InlineKeyboardButton(text="3. Путешествия и отдых", callback_data="trip")],
+    [InlineKeyboardButton(text='4. Тренажерный зал', callback_data='gym')]
 ])
 
 choose_theme_games = InlineKeyboardMarkup(inline_keyboard=[
@@ -36,6 +37,6 @@ keyboard_hide = InlineKeyboardMarkup(inline_keyboard=[
     [InlineKeyboardButton(text="Скрыть", callback_data="hide_role")]
 ])
 
-new_game_kb = InlineKeyboardMarkup(inline_keyboard=[
-    [InlineKeyboardButton(text='Заново!', callback_data='new_game')]
+again_kb = InlineKeyboardMarkup(inline_keyboard=[
+    [InlineKeyboardButton(text='Заново!', callback_data='again')]
 ])
